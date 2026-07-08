@@ -1,0 +1,945 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary Meta -->
+  <title>Peddi RamRaj — Technology Leader | Agentic AI Specialist | Full-Stack MERN Engineer</title>
+  <meta name="description" content="Peddi RamRaj — Technology Leader and Agentic AI Specialist with 14+ years building enterprise software, leading engineering teams, and shipping AI-enabled delivery across Healthcare, Banking, and Technology domains." />
+  <meta name="keywords" content="Technology Leader, Agentic AI, Full-Stack MERN, CrewAI, Claude AI, MCP, React, Node.js, Quality Engineering, Test Automation, Engineering Manager" />
+  <meta name="author" content="Peddi RamRaj" />
+  <link rel="canonical" href="https://grabutils.github.io/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://grabutils.github.io/" />
+  <meta property="og:title" content="Peddi RamRaj — Technology Leader | Agentic AI Specialist" />
+  <meta property="og:description" content="14+ years driving enterprise programs, AI-enabled delivery, and Full-Stack MERN engineering." />
+  <meta property="og:image" content="assets/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Peddi RamRaj — Technology Leader | Agentic AI Specialist" />
+  <meta name="twitter:description" content="14+ years of enterprise delivery, AI transformation, and MERN development." />
+  <meta name="twitter:image" content="assets/og-image.jpg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/svg/favicon.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#05060a" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/timeline.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Skip to main content -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- =============================================
+       CINEMATIC LOADER
+       ============================================= -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark">PR</div>
+    <div class="loader__bar"><div class="loader__bar-fill" id="loader-bar"></div></div>
+    <span class="loader__pct" id="loader-pct">0%</span>
+  </div>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- =============================================
+       NAVIGATION
+       ============================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+
+      <a href="#hero" class="nav__logo" aria-label="Back to top — Peddi RamRaj">
+        <span class="nav__logo-mark" aria-hidden="true">PR</span>
+        <span class="nav__logo-name">Peddi RamRaj</span>
+      </a>
+
+      <ul class="nav__desktop-links" role="list">
+        <li><a href="#about"       class="nav__link">About</a></li>
+        <li><a href="#timeline"    class="nav__link">Timeline</a></li>
+        <li><a href="#skills"      class="nav__link">Skills</a></li>
+        <li><a href="#ai"          class="nav__link">AI</a></li>
+        <li><a href="#projects"    class="nav__link">Projects</a></li>
+        <li><a href="#credentials" class="nav__link">Credentials</a></li>
+        <li><a href="#contact"     class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__controls">
+        <button class="nav__theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="theme-icon theme-icon--sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1"  x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22"   x2="5.64"  y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1"  y1="12" x2="3"  y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22"  y1="19.78" x2="5.64"  y2="18.36"/>
+            <line x1="18.36" y1="5.64"  x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="theme-icon theme-icon--moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="nav__hamburger" id="nav-hamburger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+    </nav>
+  </header>
+
+  <!-- Mobile nav overlay -->
+  <div class="mobile-nav" id="mobile-nav" aria-hidden="true" aria-label="Navigation menu">
+    <nav aria-label="All sections">
+      <ul class="mobile-nav__links" role="list">
+        <li><a href="#about"       class="mobile-nav__link">About</a></li>
+        <li><a href="#summary"     class="mobile-nav__link">Summary</a></li>
+        <li class="mobile-nav__divider" role="separator" aria-hidden="true"></li>
+        <li><a href="#timeline"    class="mobile-nav__link">Career Timeline</a></li>
+        <li><a href="#skills"      class="mobile-nav__link">Skills Galaxy</a></li>
+        <li><a href="#ai"          class="mobile-nav__link">AI Workflow</a></li>
+        <li class="mobile-nav__divider" role="separator" aria-hidden="true"></li>
+        <li><a href="#projects"    class="mobile-nav__link">Projects</a></li>
+        <li><a href="#leadership"  class="mobile-nav__link">Leadership</a></li>
+        <li><a href="#credentials" class="mobile-nav__link">Credentials</a></li>
+        <li><a href="#achievements" class="mobile-nav__link">Achievements</a></li>
+        <li class="mobile-nav__divider" role="separator" aria-hidden="true"></li>
+        <li><a href="#contact"     class="mobile-nav__link">Get in Touch</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- =============================================
+       MAIN CONTENT
+       ============================================= -->
+  <main id="main">
+
+    <!-- =========================================
+         HERO
+         ========================================= -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <div class="hero__bg-aurora" aria-hidden="true"></div>
+      <canvas class="hero__bg-canvas" id="hero-particles" aria-hidden="true"></canvas>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <span class="hero__badge" role="status">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            Available for Opportunities
+          </span>
+
+          <h1 class="hero__name">
+            14+ Years Building Software.<br />
+            Engineering Teams. AI Products.
+          </h1>
+
+          <p class="hero__title">
+            I am a
+            <span class="hero__typed-wrap"><span id="typed-role"></span><span class="hero__cursor">|</span></span>
+          </p>
+
+          <p class="hero__tagline">
+            Driving AI-enabled delivery transformation — from enterprise program management
+            and quality engineering leadership to production-grade agentic AI workflows —
+            across Healthcare, Banking, and Technology domains.
+          </p>
+
+          <div class="hero__actions">
+            <a href="resume/Resume-Peddi-RamRaj.pdf" class="btn btn--primary" download aria-label="Download resume as PDF">
+              <svg class="btn__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero__social" aria-label="Social links">
+            <a href="mailto:itsmeramraj01@gmail.com" class="hero__social-link" aria-label="Send email to Peddi RamRaj">
+              <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <!-- TODO: replace with your GitHub profile URL -->
+            <a href="#" class="hero__social-link" aria-label="GitHub profile" rel="noopener noreferrer" target="_blank">
+              <svg class="social-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__photo-wrapper">
+            <div class="hero__photo-placeholder">
+              <!-- Replace with: <img class="hero__photo-img" src="assets/profile.png" alt="Peddi RamRaj" loading="eager" /> -->
+              <span class="hero__photo-initials">PR</span>
+            </div>
+            <div class="hero__photo-ring"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <span>Scroll to explore</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"/>
+          <polyline points="19 12 12 19 5 12"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================
+         ABOUT
+         ========================================= -->
+    <section id="about" class="section section--alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">About</span>
+          <h2 id="about-heading" class="section-title">The Engineer Behind the <span class="grad-text">Delivery</span></h2>
+          <p class="section-subtitle">Technology leader with 14+ years of enterprise impact</p>
+        </div>
+        <div class="about__layout">
+          <div class="about__photo-col reveal reveal--left" aria-hidden="true">
+            <div class="about__photo-wrap">
+              <div class="about__photo-circle">PR</div>
+            </div>
+          </div>
+          <div class="about__body reveal reveal--right">
+            <p class="about__para">
+              I'm Peddi RamRaj, a technology leader with over 14 years of experience driving enterprise-scale programs, leading cross-functional teams, and delivering innovative solutions across Healthcare, Banking, and Technology domains.
+            </p>
+            <p class="about__para">
+              My journey has taken me from hands-on QA automation to Director-level engineering leadership — along the way integrating Agentic AI frameworks like CrewAI, Claude AI, GitHub Copilot, and the Model Context Protocol (MCP) to transform how teams plan, build, test, and ship software.
+            </p>
+            <p class="about__para">
+              I bridge the gap between business strategy and technical execution, turning complex requirements into measurable outcomes that delight stakeholders and users alike.
+            </p>
+            <div class="about__stats">
+              <div class="about__stat">
+                <span class="about__stat-value" data-counter="14" data-suffix="+">0</span>
+                <span class="about__stat-label">Years Experience</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-value" data-counter="7">0</span>
+                <span class="about__stat-label">Organizations</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-value" data-counter="30" data-suffix="+">0</span>
+                <span class="about__stat-label">Technologies</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-value" data-counter="5">0</span>
+                <span class="about__stat-label">Certifications</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         PROFESSIONAL SUMMARY
+         ========================================= -->
+    <section id="summary" class="section" aria-labelledby="summary-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Summary</span>
+          <h2 id="summary-heading" class="section-title">What I Bring to the Table</h2>
+        </div>
+        <div class="summary__layout">
+          <p class="summary__lead reveal">
+            Technology leader with expertise in Technical Project Management, Business Analysis, SOW Creation, Client Engagements, Agile Delivery, Quality Engineering, Test Program Management, Agentic AI, and Full-Stack MERN Development — with a proven track record of managing enterprise-scale programs across Healthcare, Banking, and Technology domains.
+          </p>
+          <div class="summary__pillars reveal-stagger">
+            <div class="summary__pillar">
+              <h3 class="summary__pillar-title">Project Leadership</h3>
+              <p class="summary__pillar-body">SOW creation, enterprise program management, Agile &amp; Scrum delivery, sprint governance, stakeholder communication, and release management.</p>
+            </div>
+            <div class="summary__pillar">
+              <h3 class="summary__pillar-title">Agentic AI</h3>
+              <p class="summary__pillar-body">CrewAI, Claude AI, GitHub Copilot, LangChain, and MCP integrations for AI-assisted engineering, requirements automation, and delivery acceleration.</p>
+            </div>
+            <div class="summary__pillar">
+              <h3 class="summary__pillar-title">Quality Engineering</h3>
+              <p class="summary__pillar-body">Enterprise test programs, automation architecture, quality KPIs, executive reporting, and end-to-end QA lifecycle management.</p>
+            </div>
+            <div class="summary__pillar">
+              <h3 class="summary__pillar-title">Full-Stack MERN</h3>
+              <p class="summary__pillar-body">React, React Native, Next.js, Node.js, Express.js, MongoDB — production-grade web and mobile applications at scale.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         CAREER TIMELINE
+         ========================================= -->
+    <section id="timeline" class="section section--alt" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Journey</span>
+          <h2 id="timeline-heading" class="section-title">From Associate to <span class="grad-text">Engineering Leader</span></h2>
+          <p class="section-subtitle">14+ years of evolution across QA automation, engineering, and AI-driven leadership. Click any role to expand.</p>
+        </div>
+
+        <ol class="timeline" aria-label="Work history">
+
+          <li class="timeline-item">
+            <div class="timeline-item__marker" aria-hidden="true"></div>
+            <div class="timeline-item__content" tabindex="0" role="button" aria-expanded="false">
+              <span class="timeline-item__level">Manager · AI Delivery Leader</span>
+              <div class="timeline-item__header">
+                <h3 class="timeline-item__company">Indegene Ltd</h3>
+                <span class="timeline-item__date">Jul 2025 – Dec 2025</span>
+              </div>
+              <p class="timeline-item__role">Manager &amp; Lead Business Analyst</p>
+              <span class="timeline-item__expand-hint">
+                Details
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+              <div class="timeline-item__details">
+                <ul class="timeline-item__bullets">
+                  <li>Led adoption of Agentic AI solutions leveraging CrewAI, GitHub Copilot, Claude AI, and MCP integrations to automate requirements analysis, user story generation, and project reporting.</li>
+                  <li>Utilized GitHub MCP and Playwright MCP to streamline requirements traceability, automated test case creation, and validation workflows across the delivery lifecycle.</li>
+                  <li>Collaborated with business stakeholders and product owners on requirement discovery, translating business needs into user stories, acceptance criteria, and functional specifications.</li>
+                </ul>
+                <div class="timeline-item__tags">
+                  <span class="tag">CrewAI</span><span class="tag">Claude AI</span><span class="tag">GitHub Copilot</span><span class="tag">MCP</span><span class="tag">Playwright MCP</span>
+                </div>
+                <div class="timeline-item__impact"><strong>Impact:</strong>&nbsp;Automated requirements analysis and traceability with agentic AI, accelerating delivery cycles.</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-item__marker" aria-hidden="true"></div>
+            <div class="timeline-item__content" tabindex="0" role="button" aria-expanded="false">
+              <span class="timeline-item__level">Director · Founder</span>
+              <div class="timeline-item__header">
+                <h3 class="timeline-item__company">GrabUtils Pvt Ltd</h3>
+                <span class="timeline-item__date">May 2024 – Jul 2025</span>
+              </div>
+              <p class="timeline-item__role">Director</p>
+              <span class="timeline-item__expand-hint">
+                Details
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+              <div class="timeline-item__details">
+                <ul class="timeline-item__bullets">
+                  <li>Led AI-driven engineering practices across React Native, React.js, Express.js, Node.js, and MongoDB projects using GitHub Copilot, Claude AI, and MCP-enabled tools to accelerate delivery.</li>
+                  <li>Designed AI-assisted workflows for automated code generation, feature implementation, API development, database schema creation, and unit test generation.</li>
+                  <li>Established AI-driven quality engineering practices using Playwright MCP for automated test case generation, end-to-end testing, and regression validation at scale.</li>
+                </ul>
+                <div class="timeline-item__tags">
+                  <span class="tag">React</span><span class="tag">React Native</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Claude AI</span><span class="tag">MCP</span>
+                </div>
+                <div class="timeline-item__impact"><strong>Impact:</strong>&nbsp;Founded and led an AI-driven engineering practice, accelerating full-stack delivery with agentic workflows.</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-item__marker" aria-hidden="true"></div>
+            <div class="timeline-item__content" tabindex="0" role="button" aria-expanded="false">
+              <span class="timeline-item__level">Tech Manager · Program Lead</span>
+              <div class="timeline-item__header">
+                <h3 class="timeline-item__company">Cognizant Technology Solutions <span class="timeline-item__client">(Client: Microsoft)</span></h3>
+                <span class="timeline-item__date">Mar 2023 – May 2024</span>
+              </div>
+              <p class="timeline-item__role">Tech Manager / Test Project Manager</p>
+              <span class="timeline-item__expand-hint">
+                Details
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+              <div class="timeline-item__details">
+                <ul class="timeline-item__bullets">
+                  <li>Managed enterprise-scale testing and quality engineering programs for Microsoft, overseeing project planning, resource allocation, quality governance, and release management.</li>
+                  <li>Led SOW creation, project scoping, effort estimation, staffing models, and delivery planning across multiple healthcare application initiatives.</li>
+                  <li>Defined enterprise testing strategies, automation roadmaps, governance frameworks, quality KPIs, and Agile delivery processes for distributed QA teams.</li>
+                </ul>
+                <div class="timeline-item__tags">
+                  <span class="tag">SOW</span><span class="tag">Program Management</span><span class="tag">QA Governance</span><span class="tag">Agile</span>
+                </div>
+                <div class="timeline-item__impact"><strong>Impact:</strong>&nbsp;Directed enterprise testing programs for Microsoft healthcare initiatives with defined governance and KPIs.</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-item__marker" aria-hidden="true"></div>
+            <div class="timeline-item__content" tabindex="0" role="button" aria-expanded="false">
+              <span class="timeline-item__level">Automation Architect</span>
+              <div class="timeline-item__header">
+                <h3 class="timeline-item__company">Boku Inc</h3>
+                <span class="timeline-item__date">Nov 2021 – Oct 2022</span>
+              </div>
+              <p class="timeline-item__role">Automation Architect in Test</p>
+              <span class="timeline-item__expand-hint">
+                Details
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+              <div class="timeline-item__details">
+                <ul class="timeline-item__bullets">
+                  <li>Defined automation roadmap, framework standards, and enterprise testing strategies for carrier payment solutions.</li>
+                  <li>Integrated automation reporting tools with Slack and TestOps for faster feedback loops and improved release visibility.</li>
+                  <li>Conducted architecture reviews and provided technical mentorship to distributed automation engineering teams.</li>
+                </ul>
+                <div class="timeline-item__tags">
+                  <span class="tag">Automation Architecture</span><span class="tag">TestOps</span><span class="tag">Carrier Payments</span>
+                </div>
+                <div class="timeline-item__impact"><strong>Impact:</strong>&nbsp;Set the enterprise automation roadmap for carrier payment systems, tightening feedback loops.</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-item__marker" aria-hidden="true"></div>
+            <div class="timeline-item__content" tabindex="0" role="button" aria-expanded="false">
+              <span class="timeline-item__level">Senior Software Engineer</span>
+              <div class="timeline-item__header">
+                <h3 class="timeline-item__company">ADVANCED Resources</h3>
+                <span class="timeline-item__date">Jun 2019 – Nov 2021</span>
+              </div>
+              <p class="timeline-item__role">Senior Software Engineer — QA Automation</p>
+              <span class="timeline-item__expand-hint">
+                Details
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+              <div class="timeline-item__details">
+                <ul class="timeline-item__bullets">
+                  <li>Designed scalable Selenium frameworks with Page Object Model, parallel execution, and distributed execution across enterprise test suites.</li>
+                  <li>Implemented Docker-based automation execution and CI/CD integration with Jenkins and SonarQube for continuous quality.</li>
+                  <li>Developed comprehensive API automation suites using ReadyAPI for SOAP and REST services.</li>
+                </ul>
+                <div class="timeline-item__tags">
+                  <span class="tag">Selenium</span><span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">SonarQube</span><span class="tag">ReadyAPI</span>
+                </div>
+                <div class="timeline-item__impact"><strong>Impact:</strong>&nbsp;Scaled parallelized test execution and embedded continuous quality gates into CI/CD.</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-item__marker" aria-hidden="true"></div>
+            <div class="timeline-item__content" tabindex="0" role="button" aria-expanded="false">
+              <span class="timeline-item__level">Senior Engineer</span>
+              <div class="timeline-item__header">
+                <h3 class="timeline-item__company">EPAM Systems</h3>
+                <span class="timeline-item__date">Sep 2017 – Jun 2019</span>
+              </div>
+              <p class="timeline-item__role">Senior Software Test Automation Engineer</p>
+              <span class="timeline-item__expand-hint">
+                Details
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+              <div class="timeline-item__details">
+                <ul class="timeline-item__bullets">
+                  <li>Automated regression and integration test suites for enterprise banking applications with high reliability and coverage.</li>
+                  <li>Integrated automation pipelines with Jenkins for scheduled smoke and regression execution across multiple environments.</li>
+                  <li>Worked on Hadoop batch testing, Oozie workflow validation, and REST API automation for complex data pipelines.</li>
+                </ul>
+                <div class="timeline-item__tags">
+                  <span class="tag">Selenium</span><span class="tag">Jenkins</span><span class="tag">Hadoop</span><span class="tag">REST APIs</span>
+                </div>
+                <div class="timeline-item__impact"><strong>Impact:</strong>&nbsp;Delivered reliable regression coverage for banking systems and validated large-scale data pipelines.</div>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item">
+            <div class="timeline-item__marker" aria-hidden="true"></div>
+            <div class="timeline-item__content" tabindex="0" role="button" aria-expanded="false">
+              <span class="timeline-item__level">Associate · Foundation</span>
+              <div class="timeline-item__header">
+                <h3 class="timeline-item__company">Cognizant Technology Solutions</h3>
+                <span class="timeline-item__date">Dec 2010 – Sep 2017</span>
+              </div>
+              <p class="timeline-item__role">Associate — QA Automation</p>
+              <span class="timeline-item__expand-hint">
+                Details
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+              <div class="timeline-item__details">
+                <ul class="timeline-item__bullets">
+                  <li>Developed enterprise automation frameworks using QTP/UFT and Selenium for Banking and Healthcare clients including UBS and Blue Cross Blue Shield.</li>
+                  <li>Built reusable libraries, reporting utilities, and data-driven automation frameworks adopted across multiple client engagements.</li>
+                  <li>Earned Cognizant Hall of Fame recognition for outstanding innovation in test automation and delivery excellence.</li>
+                </ul>
+                <div class="timeline-item__tags">
+                  <span class="tag">QTP / UFT</span><span class="tag">Selenium</span><span class="tag">SQL</span><span class="tag">Java</span>
+                </div>
+                <div class="timeline-item__impact"><strong>Impact:</strong>&nbsp;Built the automation foundations that shaped my 14-year engineering leadership journey.</div>
+              </div>
+            </div>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================
+         SKILLS GALAXY
+         ========================================= -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Capabilities</span>
+          <h2 id="skills-heading" class="section-title">Skills <span class="grad-text">Galaxy</span></h2>
+          <p class="section-subtitle">Hover or tap a node to explore each orbit of expertise</p>
+        </div>
+
+        <div class="galaxy" id="galaxy">
+          <div class="galaxy__ring galaxy__ring--1" aria-hidden="true"></div>
+          <div class="galaxy__ring galaxy__ring--2" aria-hidden="true"></div>
+          <div class="galaxy__ring galaxy__ring--3" aria-hidden="true"></div>
+          <div class="galaxy__core">SKILLS</div>
+          <!-- Nodes are positioned and rendered by js/skills.js -->
+        </div>
+
+        <div class="galaxy__panel glass-card" id="galaxy-panel">
+          <h3 class="galaxy__panel-title" id="galaxy-panel-title">AI &amp; Agentic Engineering</h3>
+          <div class="galaxy__panel-tags" id="galaxy-panel-tags">
+            <span class="tag">CrewAI</span><span class="tag">Claude AI</span><span class="tag">GitHub Copilot</span><span class="tag">LangChain</span><span class="tag">MCP</span>
+          </div>
+        </div>
+
+        <!-- Fallback / full listing for accessibility & SEO (also used as data source) -->
+        <div class="skills-grid sr-only" id="skills-data" aria-hidden="true">
+          <div class="skill-group" data-group="AI &amp; Agentic Engineering">
+            <div class="skill-group__tags">
+              <span class="tag">CrewAI</span><span class="tag">Claude AI</span><span class="tag">GitHub Copilot</span><span class="tag">LangChain</span><span class="tag">MCP</span><span class="tag">Agno / PhiData</span>
+            </div>
+          </div>
+          <div class="skill-group" data-group="Web &amp; Mobile">
+            <div class="skill-group__tags">
+              <span class="tag">React.js</span><span class="tag">React Native</span><span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span>
+            </div>
+          </div>
+          <div class="skill-group" data-group="Automation &amp; QA">
+            <div class="skill-group__tags">
+              <span class="tag">Selenium</span><span class="tag">Playwright</span><span class="tag">TOSCA</span><span class="tag">UFT / QTP</span><span class="tag">Cucumber / BDD</span><span class="tag">TestNG</span>
+            </div>
+          </div>
+          <div class="skill-group" data-group="Cloud &amp; DevOps">
+            <div class="skill-group__tags">
+              <span class="tag">Docker</span><span class="tag">Jenkins</span><span class="tag">GitHub Actions</span><span class="tag">SonarQube</span>
+            </div>
+          </div>
+          <div class="skill-group" data-group="Leadership &amp; Delivery">
+            <div class="skill-group__tags">
+              <span class="tag">Agile Scrum</span><span class="tag">SOW Creation</span><span class="tag">Program Management</span><span class="tag">Stakeholder Mgmt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         AI WORKFLOW
+         ========================================= -->
+    <section id="ai" class="section section--alt" aria-labelledby="ai-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">AI Engineering</span>
+          <h2 id="ai-heading" class="section-title">How an <span class="grad-text">Agentic RAG</span> Pipeline Flows</h2>
+          <p class="section-subtitle">A visual walkthrough of the retrieval-augmented generation pattern I build with LangChain, MCP, and vector databases</p>
+        </div>
+
+        <div class="ai-pipeline reveal reveal--scale" id="ai-pipeline" aria-label="AI RAG pipeline diagram: User to Prompt to LLM to Embeddings to Vector Database to Retriever to Context to LLM to Answer">
+          <!-- SVG built dynamically by js/ai.js for responsive node layout -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         PROJECTS
+         ========================================= -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 id="projects-heading" class="section-title">Featured <span class="grad-text">Projects</span></h2>
+          <p class="section-subtitle">Work spanning full-stack platforms, agentic AI systems, and automation frameworks</p>
+        </div>
+
+        <div class="projects-grid reveal-stagger">
+
+          <div class="project-card glass-card">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">CK</div>
+              <div class="project-card__links">
+                <!-- TODO: add real GitHub / live demo links -->
+                <a href="#" class="project-card__link" aria-label="View source on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                <a href="#" class="project-card__link" aria-label="View live demo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Cloud Kitchen Platform</h3>
+            <p class="project-card__desc">Full-stack ordering &amp; kitchen management platform with real-time order tracking and integrated payment processing.</p>
+            <div class="project-card__tags">
+              <span class="tag">React</span><span class="tag">Express</span><span class="tag">MongoDB</span><span class="tag">Payment Gateway</span>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">AI</div>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link" aria-label="View source on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                <a href="#" class="project-card__link" aria-label="View live demo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </div>
+            </div>
+            <h3 class="project-card__title">AI Agent Platform</h3>
+            <p class="project-card__desc">Retrieval-augmented agentic AI system with document ingestion, vector search, and conversational reasoning.</p>
+            <div class="project-card__tags">
+              <span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">OpenAI</span>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">RO</div>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link" aria-label="View source on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                <a href="#" class="project-card__link" aria-label="View live demo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Restaurant Ordering Platform</h3>
+            <p class="project-card__desc">Customer-facing ordering web app with menu management, cart, and order lifecycle tracking.</p>
+            <div class="project-card__tags">
+              <span class="tag">React</span><span class="tag">Node.js</span>
+            </div>
+          </div>
+
+          <div class="project-card glass-card">
+            <div class="project-card__top">
+              <div class="project-card__icon" aria-hidden="true">AF</div>
+              <div class="project-card__links">
+                <a href="#" class="project-card__link" aria-label="View source on GitHub"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+                <a href="#" class="project-card__link" aria-label="View live demo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+              </div>
+            </div>
+            <h3 class="project-card__title">Automation Framework</h3>
+            <p class="project-card__desc">Reusable, data-driven test automation framework for cross-browser and API regression testing.</p>
+            <div class="project-card__tags">
+              <span class="tag">Selenium</span><span class="tag">Playwright</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         LEADERSHIP
+         ========================================= -->
+    <section id="leadership" class="section section--alt" aria-labelledby="leadership-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Leadership</span>
+          <h2 id="leadership-heading" class="section-title">Leading Teams &amp; Driving Enterprise Impact</h2>
+        </div>
+
+        <div class="about__stats reveal-stagger" style="max-width:900px;margin-inline:auto;margin-bottom:3.5rem;">
+          <div class="about__stat">
+            <span class="about__stat-value" data-counter="14" data-suffix="+">0</span>
+            <span class="about__stat-label">Years Leading Delivery</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-value" data-counter="7">0</span>
+            <span class="about__stat-label">Organizations</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-value" data-counter="30" data-suffix="+">0</span>
+            <span class="about__stat-label">Technologies Mastered</span>
+          </div>
+          <div class="about__stat">
+            <span class="about__stat-value" data-counter="5">0</span>
+            <span class="about__stat-label">Certifications Earned</span>
+          </div>
+        </div>
+
+        <div class="leadership-grid reveal-stagger">
+          <div class="leadership-card glass-card">
+            <h3 class="leadership-card__title">Enterprise Program Management</h3>
+            <p class="leadership-card__body">Managing multi-team, enterprise-scale programs with full ownership of planning, execution, risk management, and stakeholder reporting.</p>
+          </div>
+          <div class="leadership-card glass-card">
+            <h3 class="leadership-card__title">Stakeholder Engagement</h3>
+            <p class="leadership-card__body">Partnering with C-suite, product owners, and business leaders to align technology delivery with strategic business objectives.</p>
+          </div>
+          <div class="leadership-card glass-card">
+            <h3 class="leadership-card__title">Cross-Functional Team Leadership</h3>
+            <p class="leadership-card__body">Building and mentoring distributed QA and engineering teams across multiple time zones, skill levels, and delivery models.</p>
+          </div>
+          <div class="leadership-card glass-card">
+            <h3 class="leadership-card__title">SOW &amp; Client Engagements</h3>
+            <p class="leadership-card__body">Creating Statements of Work, effort estimation, staffing models, and managing client relationships for enterprise engagements.</p>
+          </div>
+          <div class="leadership-card glass-card">
+            <h3 class="leadership-card__title">Delivery Governance</h3>
+            <p class="leadership-card__body">Defining quality KPIs, release governance frameworks, executive dashboards, and Agile delivery processes across complex programs.</p>
+          </div>
+          <div class="leadership-card glass-card">
+            <h3 class="leadership-card__title">AI Adoption &amp; Transformation</h3>
+            <p class="leadership-card__body">Leading enterprise-wide adoption of Agentic AI tools, driving productivity improvements, and establishing AI-enabled engineering cultures.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         CREDENTIALS (Certifications + Education)
+         ========================================= -->
+    <section id="credentials" class="section" aria-labelledby="credentials-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 id="credentials-heading" class="section-title">Certifications &amp; Education</h2>
+        </div>
+
+        <div class="cert-grid reveal-stagger">
+          <div class="cert-card glass-card">
+            <div class="cert-card__badge" aria-hidden="true">ISTQB</div>
+            <h3 class="cert-card__name">ISTQB Certified</h3>
+            <p class="cert-card__org">International Software Testing Qualifications Board</p>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-card__badge" aria-hidden="true">TOSCA</div>
+            <h3 class="cert-card__name">TOSCA TCUFL Certified</h3>
+            <p class="cert-card__org">Tricentis</p>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-card__badge" aria-hidden="true">TOSCA</div>
+            <h3 class="cert-card__name">TOSCA TCQD Certified</h3>
+            <p class="cert-card__org">Tricentis</p>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-card__badge" aria-hidden="true">CTS</div>
+            <h3 class="cert-card__name">Certified Professional — QTP 10.0</h3>
+            <p class="cert-card__org">Cognizant Technology Solutions</p>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-card__badge" aria-hidden="true">CTS</div>
+            <h3 class="cert-card__name">Certified Professional — Software Testing</h3>
+            <p class="cert-card__org">Cognizant Technology Solutions</p>
+          </div>
+          <div class="cert-card glass-card">
+            <div class="cert-card__badge" aria-hidden="true">B.Tech</div>
+            <h3 class="cert-card__name">Bachelor of Technology</h3>
+            <p class="cert-card__org">JNT University, Hyderabad</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         ACHIEVEMENTS (marquee)
+         ========================================= -->
+    <section id="achievements" class="section section--alt" aria-labelledby="achievements-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Recognition</span>
+          <h2 id="achievements-heading" class="section-title">Achievements</h2>
+          <p class="section-subtitle">Recognition earned for excellence and innovation</p>
+        </div>
+      </div>
+
+      <div class="marquee">
+        <div class="marquee__track" id="marquee-track">
+          <div class="achievement-card glass-card">
+            <div class="achievement-card__accent" aria-hidden="true"></div>
+            <h3 class="achievement-card__title">Hall of Fame</h3>
+            <p class="achievement-card__desc">Recognition for outstanding innovation in test automation and delivery excellence.</p>
+            <span class="achievement-card__org">Cognizant Technology Solutions</span>
+          </div>
+          <div class="achievement-card glass-card">
+            <div class="achievement-card__accent" aria-hidden="true"></div>
+            <h3 class="achievement-card__title">Best Consistent Performer</h3>
+            <p class="achievement-card__desc">Recognized for sustained high performance and delivery excellence in the Banking domain.</p>
+            <span class="achievement-card__org">Banking Domain Award</span>
+          </div>
+          <div class="achievement-card glass-card">
+            <div class="achievement-card__accent" aria-hidden="true"></div>
+            <h3 class="achievement-card__title">Extra Mile Award</h3>
+            <p class="achievement-card__desc">Awarded for going beyond expectations with innovative automation solutions.</p>
+            <span class="achievement-card__org">Automation Innovation</span>
+          </div>
+          <div class="achievement-card glass-card">
+            <div class="achievement-card__accent" aria-hidden="true"></div>
+            <h3 class="achievement-card__title">Pillar of the Month</h3>
+            <p class="achievement-card__desc">Monthly recognition for exemplary leadership, team support, and consistent contribution.</p>
+            <span class="achievement-card__org">Team Recognition</span>
+          </div>
+          <!-- Duplicate set for seamless infinite scroll -->
+          <div class="achievement-card glass-card" aria-hidden="true">
+            <div class="achievement-card__accent"></div>
+            <h3 class="achievement-card__title">Hall of Fame</h3>
+            <p class="achievement-card__desc">Recognition for outstanding innovation in test automation and delivery excellence.</p>
+            <span class="achievement-card__org">Cognizant Technology Solutions</span>
+          </div>
+          <div class="achievement-card glass-card" aria-hidden="true">
+            <div class="achievement-card__accent"></div>
+            <h3 class="achievement-card__title">Best Consistent Performer</h3>
+            <p class="achievement-card__desc">Recognized for sustained high performance and delivery excellence in the Banking domain.</p>
+            <span class="achievement-card__org">Banking Domain Award</span>
+          </div>
+          <div class="achievement-card glass-card" aria-hidden="true">
+            <div class="achievement-card__accent"></div>
+            <h3 class="achievement-card__title">Extra Mile Award</h3>
+            <p class="achievement-card__desc">Awarded for going beyond expectations with innovative automation solutions.</p>
+            <span class="achievement-card__org">Automation Innovation</span>
+          </div>
+          <div class="achievement-card glass-card" aria-hidden="true">
+            <div class="achievement-card__accent"></div>
+            <h3 class="achievement-card__title">Pillar of the Month</h3>
+            <p class="achievement-card__desc">Monthly recognition for exemplary leadership, team support, and consistent contribution.</p>
+            <span class="achievement-card__org">Team Recognition</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         CONTACT
+         ========================================= -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 id="contact-heading" class="section-title">Let's Build Something Great</h2>
+          <p class="section-subtitle">Open to new opportunities, consulting, and collaborations</p>
+        </div>
+
+        <div class="contact__card reveal reveal--scale">
+          <div class="contact__intro">
+            <p class="contact__body">
+              I'm open to new opportunities, consulting engagements, speaking invitations, and collaborative projects. Whether you're looking to transform your engineering team with Agentic AI, need enterprise program leadership, or simply want to connect — I'd love to hear from you.
+            </p>
+          </div>
+          <div class="contact__links">
+            <a href="mailto:itsmeramraj01@gmail.com" class="contact__item" id="contact-email">
+              <span class="contact__item-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <span class="contact__item-text"><strong>Email</strong><span>itsmeramraj01@gmail.com</span></span>
+            </a>
+            <!-- TODO: add real LinkedIn URL -->
+            <a href="#" class="contact__item" aria-label="LinkedIn profile" rel="noopener noreferrer" target="_blank">
+              <span class="contact__item-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              </span>
+              <span class="contact__item-text"><strong>LinkedIn</strong><span>Add your LinkedIn URL</span></span>
+            </a>
+            <!-- TODO: add real GitHub URL -->
+            <a href="#" class="contact__item" aria-label="GitHub profile" rel="noopener noreferrer" target="_blank">
+              <span class="contact__item-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </span>
+              <span class="contact__item-text"><strong>GitHub</strong><span>Add your GitHub URL</span></span>
+            </a>
+            <a href="resume/Resume-Peddi-RamRaj.pdf" class="contact__item" download>
+              <span class="contact__item-icon" aria-hidden="true">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </span>
+              <span class="contact__item-text"><strong>Resume</strong><span>Download PDF</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =============================================
+       FOOTER
+       ============================================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__top">
+      <div class="container footer__container">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo" aria-label="Back to top">Peddi RamRaj</a>
+          <p class="footer__tagline">Crafted with HTML, CSS, JavaScript &amp; GSAP · AI Engineering · Leadership</p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <ul class="footer__links" role="list">
+            <li><a href="#about"       class="footer__link">About</a></li>
+            <li><a href="#timeline"    class="footer__link">Timeline</a></li>
+            <li><a href="#skills"      class="footer__link">Skills</a></li>
+            <li><a href="#projects"    class="footer__link">Projects</a></li>
+            <li><a href="#contact"     class="footer__link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__social" aria-label="Social links">
+          <a href="mailto:itsmeramraj01@gmail.com" class="footer__social-link" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="LinkedIn" rel="noopener noreferrer" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" class="footer__social-link" aria-label="GitHub" rel="noopener noreferrer" target="_blank">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copyright">&copy; <span id="year"></span> Peddi RamRaj. All rights reserved.</p>
+        <p class="footer__credit">Built with HTML, CSS, JavaScript &amp; GSAP · Hosted on GitHub Pages</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+  </button>
+
+  <!-- =============================================
+       THIRD-PARTY LIBRARIES (CDN, no build step)
+       ============================================= -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.min.js"></script>
+
+  <!-- =============================================
+       APP SCRIPTS (plain scripts, dependency order)
+       ============================================= -->
+  <script src="js/loader.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/skills.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

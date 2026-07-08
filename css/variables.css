@@ -1,0 +1,84 @@
+/* =========================================================
+   DESIGN TOKENS
+   ========================================================= */
+:root {
+  /* --- Core palette (dark / cinematic default) --- */
+  --bg-0: #05060a;
+  --bg-1: #0a0d16;
+  --bg-2: #10141f;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-strong: rgba(255, 255, 255, 0.07);
+  --border: rgba(255, 255, 255, 0.10);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --text-0: #f5f7fb;
+  --text-1: #c4cadb;
+  --text-2: #8891a7;
+  --text-3: #5c6478;
+
+  --accent-blue: #4f7cff;
+  --accent-violet: #8b5cf6;
+  --accent-cyan: #22d3ee;
+  --accent-pink: #ec4899;
+
+  --gradient-primary: linear-gradient(120deg, var(--accent-blue), var(--accent-violet) 55%, var(--accent-cyan));
+  --gradient-text: linear-gradient(90deg, #7fa2ff, #b18bff 45%, #5eead4);
+  --gradient-aurora: radial-gradient(60% 50% at 20% 20%, rgba(79, 124, 255, 0.35), transparent 60%),
+                      radial-gradient(50% 45% at 80% 15%, rgba(139, 92, 246, 0.30), transparent 60%),
+                      radial-gradient(55% 50% at 50% 90%, rgba(34, 211, 238, 0.22), transparent 60%);
+
+  --shadow-glow: 0 0 40px rgba(79, 124, 255, 0.25);
+  --shadow-card: 0 20px 60px -20px rgba(0, 0, 0, 0.6);
+
+  /* --- Typography --- */
+  --font-display: 'Poppins', 'Segoe UI', sans-serif;
+  --font-body: 'Inter', 'Segoe UI', sans-serif;
+
+  --fs-hero: clamp(2.6rem, 6vw, 5rem);
+  --fs-h1: clamp(2rem, 4vw, 3.2rem);
+  --fs-h2: clamp(1.6rem, 3vw, 2.4rem);
+  --fs-h3: clamp(1.15rem, 1.6vw, 1.4rem);
+  --fs-body: 1rem;
+  --fs-sm: 0.875rem;
+  --fs-xs: 0.75rem;
+
+  /* --- Spacing / layout --- */
+  --container-w: 1200px;
+  --section-pad: clamp(4rem, 10vw, 8rem);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  /* --- Motion --- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 0.25s;
+  --dur-med: 0.5s;
+  --dur-slow: 0.9s;
+
+  --nav-h: 76px;
+  --cursor-visible: 1;
+}
+
+/* --- Light theme override --- */
+:root[data-theme="light"] {
+  --bg-0: #f6f7fb;
+  --bg-1: #ffffff;
+  --bg-2: #eef0f7;
+  --surface: rgba(10, 14, 30, 0.04);
+  --surface-strong: rgba(10, 14, 30, 0.07);
+  --border: rgba(10, 14, 30, 0.10);
+  --border-strong: rgba(10, 14, 30, 0.18);
+
+  --text-0: #10131c;
+  --text-1: #363c4d;
+  --text-2: #666e84;
+  --text-3: #9298a8;
+
+  --shadow-card: 0 20px 50px -20px rgba(20, 24, 40, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --cursor-visible: 0; }
+}

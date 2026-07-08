@@ -1,0 +1,30 @@
+/* =========================================================
+   RESPONSIVE OVERRIDES (fine-tuning beyond component-level queries)
+   ========================================================= */
+@media (max-width: 1080px) {
+  :root { --section-pad: clamp(3.2rem, 8vw, 6rem); }
+}
+
+@media (max-width: 720px) {
+  .hero__actions { flex-direction: column; width: 100%; }
+  .hero__actions .btn { width: 100%; justify-content: center; }
+
+  .contact__links { gap: 0.8rem; }
+
+  .footer__container { flex-direction: column; align-items: flex-start; text-align: left; }
+  .footer__bottom-inner { flex-direction: column; text-align: center; align-items: center; }
+}
+
+@media (max-width: 480px) {
+  .nav__logo-name { display: none; }
+  .about__stats { grid-template-columns: 1fr 1fr; }
+  .galaxy { transform: scale(0.92); }
+}
+
+/* Print styles: strip cinematic chrome for a clean resume printout */
+@media print {
+  .site-header, .mobile-nav, .loader, .cursor-dot, .cursor-ring,
+  .back-to-top, .hero__bg-canvas, .hero__bg-aurora, .hero__scroll-hint { display: none !important; }
+  body { background: #fff; color: #000; }
+  .section { padding-block: 1.5rem; }
+}
